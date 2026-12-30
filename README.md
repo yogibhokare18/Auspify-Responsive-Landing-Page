@@ -153,6 +153,43 @@ Auspify-Responsive-Landing-Page/
     └── lighthouse-report.png
 ```
 
+## 📸 Project Screenshots
+
+### 🖥️ Desktop View
+
+![Desktop View](./screenshots/desktop.png)
+
+### 📱 Tablet View (Visual Mockup)
+
+![Tablet View](./screenshots/tablet.png)
+
+### 📱 Mobile View
+
+![Mobile View](./screenshots/mobile.png)
+
+### 🚀 Hero Section
+
+![Hero Section](./screenshots/hero-section.png)
+
+### 💻 Services Section
+
+![Services Section](./screenshots/services-section.png)
+
+### 📞 Contact and CTA Section
+
+![Contact Section](./screenshots/contact-section.png)
+
+### ⚡ Lighthouse Performance Report
+
+| Category | Score |
+|----------|-------|
+| Performance | 77/100 |
+| Accessibility | 100/100 |
+| Best Practices | 100/100 |
+| SEO | 92/100 |
+
+![Lighthouse Report](./screenshots/lighthouse-report.png)
+
 ---
 
 ## 🚀 Live Demo
