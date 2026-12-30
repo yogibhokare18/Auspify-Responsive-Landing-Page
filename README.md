@@ -189,8 +189,15 @@ Lighthouse report will be added after verification.
 
 ## 🚀 Live Demo
 
-GitHub Pages deployment link will be added
-after successful deployment.
+[![Live Demo](https://img.shields.io/badge/Live-Demo-2563EB?style=for-the-badge&logo=github)](https://yogibhokare18.github.io/Auspify-Responsive-Landing-Page/)
+
+🌐 **Live Website:**
+
+https://yogibhokare18.github.io/Auspify-Responsive-Landing-Page/
+
+📂 **GitHub Repository:**
+
+https://github.com/yogibhokare18/Auspify-Responsive-Landing-Page
 
 ---
 
