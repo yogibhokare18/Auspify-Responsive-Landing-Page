@@ -286,6 +286,7 @@ Auspify Technologies.
 - Front End Development Intern
 - GitHub: [yogibhokare18](https://github.com/yogibhokare18)
 - Instagram: [@codewithyogi_2005](https://www.instagram.com/codewithyogi_2005/)
+- Linkedin: [yoginand bhokare](https://www.linkedin.com/in/yoginand-bhokare-725b51275/)
 
 ---
 
